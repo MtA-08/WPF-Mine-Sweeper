@@ -1,3 +1,6 @@
+[Home](README.md) | [**Gallery**](GALLERY.md)
+---
+
 # WPF Mine Sweeper
 
 Ein Minesweeper-Spiel für Windows, entwickelt mit C# und WPF. Auf einem verdeckten Spielfeld liegen zufällig verteilte Minen. Zahlen zeigen, wie viele Minen sich in den bis zu acht benachbarten Feldern befinden.
