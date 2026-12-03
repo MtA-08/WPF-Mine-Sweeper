@@ -1,4 +1,4 @@
-[Home](README.md) | [**Gallery**](GALLERY.md)
+[Home](README.md) | [**Gallery**](Gallery.md)
 ---
 
 # WPF Mine Sweeper
